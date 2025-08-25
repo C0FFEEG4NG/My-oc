@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet My OCs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for a more modern look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4f46e5;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6366f1;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header and Navigation -->
+    <header class="bg-gray-800/80 backdrop-blur-sm sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl md:text-3xl font-bold text-white tracking-tight">
+                <a href="#" class="hover:text-indigo-400 transition duration-300">My OCs</a>
+            </h1>
+            <nav class="hidden md:flex space-x-6 items-center">
+                <a href="#meet" class="text-gray-300 hover:text-indigo-400 transition duration-300">Meet My OCs</a>
+                <a href="#universe" class="text-gray-300 hover:text-indigo-400 transition duration-300">Universe</a>
+                <a href="#trivia" class="text-gray-300 hover:text-indigo-400 transition duration-300">Trivia</a>
+                <a href="#qna" class="text-gray-300 hover:text-indigo-400 transition duration-300">Q&A</a>
+                <a href="#request" class="text-gray-300 hover:text-indigo-400 transition duration-300">Request</a>
+                <a href="#links" class="text-gray-300 hover:text-indigo-400 transition duration-300">Links</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#meet" class="block py-2 text-gray-300 hover:text-indigo-400">Meet My OCs</a>
+            <a href="#universe" class="block py-2 text-gray-300 hover:text-indigo-400">Universe</a>
+            <a href="#trivia" class="block py-2 text-gray-300 hover:text-indigo-400">Trivia</a>
+            <a href="#qna" class="block py-2 text-gray-300 hover:text-indigo-400">Q&A</a>
+            <a href="#request" class="block py-2 text-gray-300 hover:text-indigo-400">Request</a>
+            <a href="#links" class="block py-2 text-gray-300 hover:text-indigo-400">Links</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Section: Meet My OCs -->
+        <section id="meet" class="py-16">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Meet My OCs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- OC Card 1 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/1e1b4b/ffffff?text=OC+1" alt="OC 1" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e1b4b/ffffff?text=Image+Not+Found';">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-indigo-400 mb-2">OC 1</h3>
+                        <p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    </div>
+                </div>
+                <!-- OC Card 2 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/4c1d95/ffffff?text=OC+2" alt="OC 2" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/4c1d95/ffffff?text=Image+Not+Found';">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-indigo-400 mb-2">OC 2</h3>
+                        <p class="text-gray-400">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    </div>
+                </div>
+                <!-- OC Card 3 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/5b21b6/ffffff?text=OC+3" alt="OC 3" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/5b21b6/ffffff?text=Image+Not+Found';">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-indigo-400 mb-2">OC 3</h3>
+                        <p class="text-gray-400">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                    </div>
+                </div>
+                <!-- OC Card 4 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/064e3b/ffffff?text=OC+4" alt="OC 4" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/064e3b/ffffff?text=Image+Not+Found';">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-indigo-400 mb-2">OC 4</h3>
+                        <p class="text-gray-400">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                    </div>
+                </div>
+                <!-- OC Card 5 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/7f1d1d/ffffff?text=OC+5" alt="OC 5" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/7f1d1d/ffffff?text=Image+Not+Found';">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-indigo-400 mb-2">OC 5</h3>
+                        <p class="text-gray-400">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Universe -->
+        <section id="universe" class="py-16">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Universe Title</h2>
+            <div class="max-w-3xl mx-auto bg-gray-800 p-8 rounded-lg shadow-xl">
+                <p class="text-gray-300 leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section: Trivia -->
+        <section id="trivia" class="py-16">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Trivia</h2>
+            <div class="max-w-3xl mx-auto bg-gray-800 p-8 rounded-lg shadow-xl">
+                <ul class="list-disc list-inside space-y-4 text-gray-300">
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    <li>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</li>
+                    <li>Ut enim ad minim veniam, quis nostrud exercitation ullamco.</li>
+                    <li>Duis aute irure dolor in reprehenderit in voluptate velit esse.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section: Q&A -->
+        <section id="qna" class="py-16">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Q & A</h2>
+            <div class="max-w-3xl mx-auto space-y-8">
+                <!-- Q1 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-xl">
+                    <h3 class="font-bold text-lg text-indigo-400">Q: Placeholder Question One?</h3>
+                    <p class="text-gray-300 mt-2">A: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+                </div>
+                <!-- Q2 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-xl">
+                    <h3 class="font-bold text-lg text-indigo-400">Q: Placeholder Question Two?</h3>
+                    <p class="text-gray-300 mt-2">A: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Request to Add your OCs -->
+        <section id="request" class="py-16">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Request to Add Your OC</h2>
+            <div class="max-w-3xl mx-auto bg-gray-800 p-8 rounded-lg shadow-xl">
+                <p class="text-center text-gray-400 mb-6">Want to see your OC featured here? Fill out the form below! (Note: This is a template form and is not functional).</p>
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label for="oc-name" class="block text-sm font-medium text-gray-300">Your OC's Name</label>
+                        <input type="text" id="oc-name" name="oc-name" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-2 px-3 text-white focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter OC Name">
+                    </div>
+                    <div>
+                        <label for="creator-name" class="block text-sm font-medium text-gray-300">Your Name/Alias</label>
+                        <input type="text" id="creator-name" name="creator-name" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-2 px-3 text-white focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter Your Name">
+                    </div>
+                    <div>
+                        <label for="oc-description" class="block text-sm font-medium text-gray-300">OC Description</label>
+                        <textarea id="oc-description" name="oc-description" rows="4" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-2 px-3 text-white focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Tell us about your OC..."></textarea>
+                    </div>
+                     <div>
+                        <label for="oc-image" class="block text-sm font-medium text-gray-300">Link to OC Image</label>
+                        <input type="url" id="oc-image" name="oc-image" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-2 px-3 text-white focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="https://example.com/image.png">
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-300">
+                            Submit Request
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Section: Links -->
+        <section id="links" class="py-16">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Links</h2>
+            <div class="flex justify-center items-center space-x-6">
+                <a href="#" class="text-gray-400 hover:text-indigo-400 transition-colors duration-300">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-indigo-400 transition-colors duration-300">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" /></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-indigo-400 transition-colors duration-300">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363-.416 2.427.465C9.53 2.013 9.884 2 12.315 2zM12 7a5 5 0 100 10 5 5 0 000-10zm0-2a7 7 0 110 14 7 7 0 010-14zm6.406-1.18a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5z" clip-rule="evenodd" /></svg>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 border-t border-gray-700">
+        <div class="container mx-auto px-6 py-4 text-center text-gray-400">
+            <p>&copy; 2024 Placeholder Name. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
